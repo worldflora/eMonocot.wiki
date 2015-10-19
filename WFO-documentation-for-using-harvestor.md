@@ -18,15 +18,17 @@ Type=DwC_Archive
 
 Drop down options for Type are :  
 DwC_Archive, IDENTIFICATION_KEY, PHYLOGENTIC_TREE, GBIF, IUCN
+
 url should point to a web accessible version of the resource
 
 Add parameters to the resource
 
 Enter parameter name e.g. taxon.processing.mode  Then click “add parameter”.  Once parameter shows up add the value for the parameter e.g. MPORT_TAXA_BY_AUTHORITY
+
 Note:  parameter names are all lowercase terms separated by periods and parameter values are all UPPERCASE TERMS separated by underscores
 
-List of parameter options
-_taxon.processing.mode_
+List of parameter options  
+_taxon.processing.mode_  
    IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.
    IMPORT_TAXA
    CHECK_TAXA
