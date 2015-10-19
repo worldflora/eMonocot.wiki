@@ -33,16 +33,19 @@ _taxon.processing.mode_
    IMPORT_TAXA
    CHECK_TAXA
 
-_reference.processing.mode_--
+_reference.processing.mode_
+
 SKIP_REFERENCES – use when there are no references in the DWC Archive
 IMPORT_REFERENCES_DONT_DELETE_GLOBAL
 IMPORT_REFERENCES
 
 _vernacularName.processing.mode_
+
 SKIP_VERNACULAR_NAME – use if you want to only upload the scientific names and ignore the common names
 IMPORT_VERNACULAR_NAME – use if you want to upload the common names 
 
 _family_
+
 Type in any relevant family names – e.g. Asparagaceae (family flag is optional but makes it run faster)
 
 _image.processing.mode_
