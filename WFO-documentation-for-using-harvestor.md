@@ -38,16 +38,17 @@ SKIP_REFERENCES – use when there are no references in the DWC Archive
 IMPORT_REFERENCES_DONT_DELETE_GLOBAL
 IMPORT_REFERENCES
 
-vernacularName.processing.mode
+_vernacularName.processing.mode_
 SKIP_VERNACULAR_NAME – use if you want to only upload the scientific names and ignore the common names
 IMPORT_VERNACULAR_NAME – use if you want to upload the common names 
 
-family
+_family_
 Type in any relevant family names – e.g. Asparagaceae (family flag is optional but makes it run faster)
-image.processing.mode 
+
+_image.processing.mode_ 
 IMPORT_IMAGES
 
-Other available parameters:
+_Other available parameters:_
 CHECK_TAXA
 IMPORT_DESCRIPTIONS
 IMPORT_DESCRIPTIONS_DONT_DELETE_GLOBAL
