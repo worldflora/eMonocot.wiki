@@ -1,26 +1,30 @@
 **Create an organization**
+
 e.g. The Plant List
 Note that name, id, and contact email are required fields.  ID can be anything you want it to be e.g. “TPL”
 
-Create a resource linked to that org
+**Create a resource linked to that org**
+
 From the organization page click on “Create a new resource”
 Add: Resource Name, URL and Type
 Example,
-Resource Name = Harvest The Plant List
-URL= https://github.com/worldflora/tpl/archive/master.zip
-Type=DwC_Archive
+  Resource Name = Harvest The Plant List
+  URL= https://github.com/worldflora/tpl/archive/master.zip
+  Type=DwC_Archive
 Drop down options for Type are :  
 DwC_Archive, IDENTIFICATION_KEY, PHYLOGENTIC_TREE, GBIF, IUCN
 url should point to a web accessible version of the resource
+
 Add parameters to the resource
+
 Enter parameter name e.g. taxon.processing.mode  Then click “add parameter”.  Once parameter shows up add the value for the parameter e.g. MPORT_TAXA_BY_AUTHORITY
 Note:  parameter names are all lowercase terms separated by periods and parameter values are all UPPERCASE TERMS separated by underscores
 
 List of parameter options
-taxon.processing.mode
-IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.
-IMPORT_TAXA
-CHECK_TAXA
+_taxon.processing.mode_
+   IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.
+   IMPORT_TAXA
+   CHECK_TAXA
 
 reference.processing.mode
 SKIP_REFERENCES – use when there are no references in the DWC Archive
