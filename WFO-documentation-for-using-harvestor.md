@@ -45,7 +45,8 @@ IMPORT_VERNACULAR_NAME – use if you want to upload the common names
 _family_
 Type in any relevant family names – e.g. Asparagaceae (family flag is optional but makes it run faster)
 
-_image.processing.mode_ 
+_image.processing.mode_
+
 IMPORT_IMAGES
 
 _Other available parameters:_
