@@ -50,7 +50,7 @@ Type in any relevant family names – e.g. Asparagaceae (family flag is optional
 _image.processing.mode_  
 IMPORT_IMAGES
 
-_Other available parameters:_
+_Other available parameters:_  
 CHECK_TAXA  
 IMPORT_DESCRIPTIONS  
 IMPORT_DESCRIPTIONS_DONT_DELETE_GLOBAL  
