@@ -6,11 +6,16 @@ Note that name, id, and contact email are required fields.  ID can be anything y
 **Create a resource linked to that org**
 
 From the organization page click on “Create a new resource”
+
 Add: Resource Name, URL and Type
+
 Example,
   Resource Name = Harvest The Plant List
-  URL= https://github.com/worldflora/tpl/archive/master.zip
-  Type=DwC_Archive
+  
+URL= https://github.com/worldflora/tpl/archive/master.zip
+  
+Type=DwC_Archive
+
 Drop down options for Type are :  
 DwC_Archive, IDENTIFICATION_KEY, PHYLOGENTIC_TREE, GBIF, IUCN
 url should point to a web accessible version of the resource
