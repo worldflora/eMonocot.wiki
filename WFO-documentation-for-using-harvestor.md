@@ -33,7 +33,7 @@ _taxon.processing.mode_
    IMPORT_TAXA
    CHECK_TAXA
 
-_reference.processing.mode_
+_reference.processing.mode_--
 SKIP_REFERENCES – use when there are no references in the DWC Archive
 IMPORT_REFERENCES_DONT_DELETE_GLOBAL
 IMPORT_REFERENCES
