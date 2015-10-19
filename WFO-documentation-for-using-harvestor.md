@@ -34,9 +34,8 @@ _taxon.processing.mode_
    CHECK_TAXA
 
 _reference.processing.mode_
-
 SKIP_REFERENCES – use when there are no references in the DWC Archive
-IMPORT_REFERENCES_DONT_DELETE_GLOBAL – 
+IMPORT_REFERENCES_DONT_DELETE_GLOBAL
 IMPORT_REFERENCES
 
 vernacularName.processing.mode
