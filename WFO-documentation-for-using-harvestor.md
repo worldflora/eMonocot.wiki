@@ -90,12 +90,14 @@ _Other available parameters:_  (Note:  I was unable to verify what these paramet
 
 **Place Content files in a public location for harvesting**  
 
-Note:  Currently These files have to be located in a http environment and not https because eMonocot cannot unpack the zip files in https.  Code changes will need to be made to allow for files in https locations such as Dropbox, Google Drive.
+Note:  Currently These files have to be located in a http environment and not https because eMonocot cannot unpack the zip files in https.  Code changes will need to be made to allow for files in https locations such as Dropbox, Google Drive.  
+
 
 **Run Harvester**
 To begin the harvest, click on the Resource page and choose the “Harvest” button at the top of the page  
 
-**To monitor progress of the upload**
+**To monitor progress of the upload**   
+
 Progress is visible on the resource page as the numbers at the bottom increase e.g.  http://demo.worldfloraonline.org/resource/32769, or by following the "Harvester Link" from the resource page (requires a username and password - admin/letmein) which shows progress of each step.
 
 **In case of errors**  
