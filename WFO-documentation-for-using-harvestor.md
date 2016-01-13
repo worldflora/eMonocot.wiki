@@ -1,7 +1,6 @@
-**Create an organization**
-
+**Create an organization**  
 e.g. The Plant List  
-Note: name, id, and contact email are required fields.  ID can be anything you want it to be e.g. “TPL”
+Note: name, id, and contact email are required fields.  ID can be anything you want it to be e.g. “TPL”  
 
 **Create a resource linked to that org**
 
