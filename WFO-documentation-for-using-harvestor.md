@@ -120,7 +120,8 @@ _Rights_
 
 eMonocot is looking for rights info in meta.xml file
 
-``<field index="28" term="http://purl.org/dc/terms/rights" default="See <a href="http://kew.org/about-kew/website-information/legal-notices/index.htm">http://kew.org/about-kew/website-information/legal-notices/index.htm</a> You may use data on these Terms and Conditions and on further condition that: The data is not used for commercial purposes; You may copy and retain data solely for scholarly, educational or research purposes; You may not publish our data, except for small extracts provided for illustrative purposes and duly acknowledged; You acknowledge the source of the data by the words "With the permission of the Trustees of the Royal Botanic Gardens, Kew" in a position which is reasonably prominent in view of your use of the data; Any other use of data or any other content from this website may only be made with our prior written agreement."/> ``
+``<field index="28" term="http://purl.org/dc/terms/rights" default="See <a href="http://kew.org/about-kew/website-information/legal-notices/index.htm">http://kew.org/about-kew/website-information/legal-notices/index.htm</a> You may use data on these Terms and Conditions and on further condition that: The data is not used for commercial purposes; You may copy and retain data solely for scholarly, educational or research purposes; You may not publish our data, except for small extracts provided for illustrative purposes and duly acknowledged; You acknowledge the source of the data by the words "With the permission of the Trustees of the Royal Botanic Gardens, Kew" in a position which is reasonably prominent in view of your use of the data; Any other use of data or any other content from this website may only be made with our prior written agreement."/> ``  
+
 If the harvestor does not recognize any rights information in the meta.xml or eml files it inserts a default value “All Rights Reserved”    
 
 _taxonRank_  
