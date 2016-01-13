@@ -10,11 +10,9 @@ From the organization page click on “Create a new resource”
 Add: Resource Name, URL and Type
 
 Example,  
- Resource Name = Harvest The Plant List
-  
-URL= https://github.com/worldflora/tpl/archive/master.zip
-  
-Type=DwC_Archive
+*  Resource Name = Harvest The Plant List
+* URL= https://github.com/worldflora/tpl/archive/master.zip
+* Type=DwC_Archive
 
 Drop down options for Type are :  
 DwC_Archive, IDENTIFICATION_KEY, PHYLOGENTIC_TREE, GBIF, IUCN
