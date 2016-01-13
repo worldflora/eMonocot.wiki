@@ -9,8 +9,8 @@ From the organization page click on “Create a new resource”
 
 Add: Resource Name, URL and Type
 
-Example,
-  Resource Name = Harvest The Plant List
+Example,  
+ Resource Name = Harvest The Plant List
   
 URL= https://github.com/worldflora/tpl/archive/master.zip
   
