@@ -88,34 +88,40 @@ _Other available parameters:_  (Note:  I was unable to verify what these paramet
 * SKIP_VERNACULAR_NAME  
 * SKIP_WITH_ERROR
 
-_Place Content files in a public location for harvesting_
+**Place Content files in a public location for harvesting**  
+
 Note:  Currently These files have to be located in a http environment and not https because eMonocot cannot unpack the zip files in https.  Code changes will need to be made to allow for files in https locations such as Dropbox, Google Drive.
 
-Run Harvester
-To begin the harvest click on the Resource page and choose the “Harvest” button at the top of the page
-To monitor progress of the upload
+**Run Harvester**
+To begin the harvest, click on the Resource page and choose the “Harvest” button at the top of the page  
+
+**To monitor progress of the upload**
 Progress is visible on the resource page as the numbers at the bottom increase e.g.  http://demo.worldfloraonline.org/resource/32769, or by following the "Harvester Link" from the resource page (requires a username and password - admin/letmein) which shows progress of each step.
 
+**In case of errors**  
 
-
-In case of errors, 
 The most detailed information is available in /var/log/tomcat7/world-flora-harvest.log
-the second place is the import job definition: https://github.com/RBGKew/eMonocot/blob/master/emonocot-harvest/src/main/resources/META-INF/spring/batch/jobs/darwinCoreArchiveHarvesting.xml
-If harvest stalls and you can’t quit the job
-Go to the resource page, and choose "Edit this resource".  Delete "STARTED" from the "Status" field, and save the resource.  The "Harvest" button will then be reactivated.
-Reharvesting
- "Harvest Changes" checks if the file has been modified, according to the web server, and doesn't bother to reharvest if it hasn't.
+the second place is the import job definition: https://github.com/RBGKew/eMonocot/blob/master/emonocot-harvest/src/main/resources/META-INF/spring/batch/jobs/darwinCoreArchiveHarvesting.xml  
 
+**If harvest stalls and you can’t quit the job**  
 
-How values are mapped from resource file to the user interface in eMonocot
-Rights
+Go to the resource page, and choose "Edit this resource".  Delete "STARTED" from the "Status" field, and save the resource.  The "Harvest" button will then be reactivated.  
+
+**Reharvesting**  
+
+ "Harvest Changes" checks if the file has been modified, according to the web server, and doesn't bother to reharvest if it hasn't.  
+
+**How values are mapped from resource file to the user interface in eMonocot**  
+
+_Rights_
 eMonocot is looking for rights info in meta.xml file
 e.g. 
-<field index="28" term="http://purl.org/dc/terms/rights" default="See <a href="http://kew.org/about-kew/website-information/legal-notices/index.htm">http://kew.org/about-kew/website-information/legal-notices/index.htm</a> You may use data on these Terms and Conditions and on further condition that: The data is not used for commercial purposes; You may copy and retain data solely for scholarly, educational or research purposes; You may not publish our data, except for small extracts provided for illustrative purposes and duly acknowledged; You acknowledge the source of the data by the words "With the permission of the Trustees of the Royal Botanic Gardens, Kew" in a position which is reasonably prominent in view of your use of the data; Any other use of data or any other content from this website may only be made with our prior written agreement."/>
-If the harvestor does not recognize any rights information in the meta.xml or eml files it inserts a default value “All Rights Reserved”  
+<field index="28" term="http://purl.org/dc/terms/rights" default="See <a href="http://kew.org/about-kew/website-information/legal-notices/index.htm">http://kew.org/about-kew/website-information/legal-notices/index.htm</a> You may use data on these Terms and Conditions and on further condition that: The data is not used for commercial purposes; You may copy and retain data solely for scholarly, educational or research purposes; You may not publish our data, except for small extracts provided for illustrative purposes and duly acknowledged; You acknowledge the source of the data by the words "With the permission of the Trustees of the Royal Botanic Gardens, Kew" in a position which is reasonably prominent in view of your use of the data; Any other use of data or any other content from this website may only be made with our prior written agreement."/>  
 
+If the harvestor does not recognize any rights information in the meta.xml or eml files it inserts a default value “All Rights Reserved”    
 
-taxonRank
+_taxonRank_  
+
 values in this field will show up in a search results page under Rank.  Terms in the contributor’s file must match those in the controlled vocabulary.  For a list of terms see below
   
 
