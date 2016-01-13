@@ -93,7 +93,8 @@ _Other available parameters:_  (Note:  I was unable to verify what these paramet
 Note:  Currently These files have to be located in a http environment and not https because eMonocot cannot unpack the zip files in https.  Code changes will need to be made to allow for files in https locations such as Dropbox, Google Drive.  
 
 
-**Run Harvester**
+**Run Harvester**  
+
 To begin the harvest, click on the Resource page and choose the “Harvest” button at the top of the page  
 
 **To monitor progress of the upload**   
