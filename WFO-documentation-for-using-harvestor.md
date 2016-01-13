@@ -26,9 +26,9 @@ Note:  parameter names are all lowercase terms separated by periods and paramete
 
 List of parameter options  
 _taxon.processing.mode_  
-   * IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.  
-*    IMPORT_TAXA
-*    CHECK_TAXA
+* IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.  
+* IMPORT_TAXA
+* CHECK_TAXA
 
 _reference.processing.mode_
 
