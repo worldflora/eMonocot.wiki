@@ -42,7 +42,7 @@ _vernacularName.processing.mode_
 * IMPORT_VERNACULAR_NAME – use if you want to upload the common names 
 
 _family_  
-Type in any relevant family names – e.g. Asparagaceae (family parameter is optional but supposedly makes it run faster)
+* Type in any relevant family names – e.g. Asparagaceae (family parameter is optional but supposedly makes it run faster)
 
 _image.processing.mode_  
 * IMPORT_IMAGES
