@@ -1,13 +1,13 @@
 **Create an organization**
 
 e.g. The Plant List  
-Note that name, id, and contact email are required fields.  ID can be anything you want it to be e.g. “TPL”
+Note: name, id, and contact email are required fields.  ID can be anything you want it to be e.g. “TPL”
 
 **Create a resource linked to that org**
 
 From the organization page click on “Create a new resource”
 
-Add: Resource Name, URL and Type
+_Add: Resource Name, URL and Type_
 
 Example,  
 *  Resource Name = Harvest The Plant List
@@ -17,79 +17,79 @@ Example,
 Drop down options for Type are :  
 DwC_Archive, IDENTIFICATION_KEY, PHYLOGENTIC_TREE, GBIF, IUCN
 
-url should point to a web accessible version of the resource
+Note:  url should point to a web accessible version of the resource
 
-Add parameters to the resource
+_Add parameters to the resource_
 
-Enter parameter name e.g. taxon.processing.mode  Then click “add parameter”.  Once parameter shows up add the value for the parameter e.g. MPORT_TAXA_BY_AUTHORITY
+Enter parameter name e.g. taxon.processing.mode  Then click “add parameter”.  Once parameter shows up add the value for the parameter e.g. IMPORT_TAXA_BY_AUTHORITY
 
 Note:  parameter names are all lowercase terms separated by periods and parameter values are all UPPERCASE TERMS separated by underscores
 
 List of parameter options  
 _taxon.processing.mode_  
-   IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.  
-   IMPORT_TAXA
-   CHECK_TAXA
+   * IMPORT_TAXA_BY_AUTHORITY – use when you are uploading a taxonomic backbone file that other content files will be matched to.  
+*    IMPORT_TAXA
+*    CHECK_TAXA
 
 _reference.processing.mode_
 
-SKIP_REFERENCES – use when there are no references in the DWC Archive
-IMPORT_REFERENCES_DONT_DELETE_GLOBAL  
-IMPORT_REFERENCES
+* SKIP_REFERENCES – use when there are no references in the DWC Archive
+* IMPORT_REFERENCES_DONT_DELETE_GLOBAL  
+* IMPORT_REFERENCES
 
 _vernacularName.processing.mode_
 
-SKIP_VERNACULAR_NAME – use if you want to only upload the scientific names and ignore the common names  
-IMPORT_VERNACULAR_NAME – use if you want to upload the common names 
+* SKIP_VERNACULAR_NAME – use if you want to only upload the scientific names and ignore the common names  
+* IMPORT_VERNACULAR_NAME – use if you want to upload the common names 
 
 _family_  
-Type in any relevant family names – e.g. Asparagaceae (family flag is optional but makes it run faster)
+Type in any relevant family names – e.g. Asparagaceae (family parameter is optional but supposedly makes it run faster)
 
 _image.processing.mode_  
-IMPORT_IMAGES
+* IMPORT_IMAGES
 
-_Other available parameters:_  
-CHECK_TAXA  
-IMPORT_DESCRIPTIONS  
-IMPORT_DESCRIPTIONS_DONT_DELETE_GLOBAL  
-IMPORT_DISTRIBUTION  
-IMPORT_DISTRIBUTION_DONT_DELETE_GLOBAL  
-IMPORT_IDENTIFIERS  
-IMPORT_IDENTIFIERS_DONT_DELETE_GLOBAL  
-IMPORT_IMAGES  
-IMPORT_IMAGES_DONT_DELETE_GLOBAL  
-IMPORT_KEYS  
-IMPORT_KEYS_DONT_DELETE_GLOBAL  
-IMPORT_MEASUREMENT_OR_FACT  
-IMPORT_MEASUREMENT_OR_FACT_DONT_DELETE_GLOBAL  
-IMPORT_PHYLOGENIES  
-IMPORT_PHYLOGENIES_DONT_DELETE_GLOBAL  
-IMPORT_REFERENCES  
-IMPORT_REFERENCES_DONT_DELETE_GLOBAL  
-IMPORT_TAXA  
-IMPORT_TAXA_BY_AUTHORITY  
-IMPORT_TERMS  
-IMPORT_TERMS_DONT_DELETE_GLOBAL   
-IMPORT_TYPE_AND_SPECIMEN  
-IMPORT_TYPE_AND_SPECIMEN_DONT_DELETE_GLOBAL  
-IMPORT_VERNACULAR_NAME  
-IMPORT_VERNACULAR_NAME_DONT_DELETE_GLOBAL  
-NOT_MODIFIED  
-SKIP_DESCRIPTIONS  
-SKIP_DISTRIBUTION  
-SKIP_IDENTIFIERS  
-SKIP_IMAGES  
-SKIP_KEYS  
-SKIP_MEASUREMENT_OR_FACT  
-SKIP_PHYLOGENIES  
-SKIP_REFERENCES  
-SKIP_TAXA  
-SKIP_TERMS  
-SKIP_TYPE_AND_SPECIMEN  
-SKIP_VERNACULAR_NAME  
-SKIP_WITH_ERROR
+_Other available parameters:_  (Note:  I was unable to verify what these parameters did from the Kew folks)
+* CHECK_TAXA  
+* IMPORT_DESCRIPTIONS  
+* IMPORT_DESCRIPTIONS_DONT_DELETE_GLOBAL  
+* IMPORT_DISTRIBUTION  
+* IMPORT_DISTRIBUTION_DONT_DELETE_GLOBAL  
+* IMPORT_IDENTIFIERS  
+* IMPORT_IDENTIFIERS_DONT_DELETE_GLOBAL  
+* IMPORT_IMAGES  
+* IMPORT_IMAGES_DONT_DELETE_GLOBAL  
+* IMPORT_KEYS  
+* IMPORT_KEYS_DONT_DELETE_GLOBAL  
+* IMPORT_MEASUREMENT_OR_FACT  
+* IMPORT_MEASUREMENT_OR_FACT_DONT_DELETE_GLOBAL  
+* IMPORT_PHYLOGENIES  
+* IMPORT_PHYLOGENIES_DONT_DELETE_GLOBAL  
+* IMPORT_REFERENCES  
+* IMPORT_REFERENCES_DONT_DELETE_GLOBAL  
+* IMPORT_TAXA  
+* IMPORT_TAXA_BY_AUTHORITY  
+* IMPORT_TERMS  
+* IMPORT_TERMS_DONT_DELETE_GLOBAL   
+* IMPORT_TYPE_AND_SPECIMEN  
+* IMPORT_TYPE_AND_SPECIMEN_DONT_DELETE_GLOBAL  
+* IMPORT_VERNACULAR_NAME  
+* IMPORT_VERNACULAR_NAME_DONT_DELETE_GLOBAL  
+* NOT_MODIFIED  
+* SKIP_DESCRIPTIONS  
+* SKIP_DISTRIBUTION  
+* SKIP_IDENTIFIERS  
+* SKIP_IMAGES  
+* SKIP_KEYS  
+* SKIP_MEASUREMENT_OR_FACT  
+* SKIP_PHYLOGENIES  
+* SKIP_REFERENCES  
+* SKIP_TAXA  
+* SKIP_TERMS  
+* SKIP_TYPE_AND_SPECIMEN  
+* SKIP_VERNACULAR_NAME  
+* SKIP_WITH_ERROR
 
-Place Content files in a public location for harvesting
+_Place Content files in a public location for harvesting_
 Note:  Currently These files have to be located in a http environment and not https because eMonocot cannot unpack the zip files in https.  Code changes will need to be made to allow for files in https locations such as Dropbox, Google Drive.
 
 Run Harvester
